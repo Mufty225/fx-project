@@ -1,0 +1,68 @@
+  body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+    }
+.login-box{
+     background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+      justify-content: center;
+      margin: 50px;
+      
+}
+.login-box h1{
+    color: rgb(167, 7, 7);
+    transform: 0.5s;
+    cursor: pointer;
+}
+.login-box h1:hover{
+    color: rgb(22, 22, 180);
+}
+   header {
+      position: fixed;  
+      top: 0;
+      color: rgb(0, 0, 0);
+      font-size: 20px;
+      z-index: 1000;   
+      
+    }
+    .rk img{
+        border: 1px solid white;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+       
+        
+    }
+    .rk{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        justify-content: space-between;
+        margin: 20px;
+        margin-right: 20px;
+        transform: transform 0.3s;
+    
+    }
+    body:hover img{
+         animation: spin 1s infinite;
+
+    }
+    @keyframes spin {
+        from{
+            transform: rotate(0deg);
+
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+  

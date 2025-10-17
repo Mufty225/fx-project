@@ -1,0 +1,115 @@
+header{
+    background-color: #0a0000;
+     box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    border: 1px solid;
+    border-radius: 15%;
+   
+  
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+}
+.logo img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+.nav a{
+     text-decoration: none;
+    color: white;
+     margin: 20px;
+}
+   /* General Section Styling */
+#about {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #fafafa;
+  padding: 48px 20px;
+  color: #121212;
+  line-height: 1.6;
+}
+
+.about-container {
+  max-width: 980px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Heading Styles */
+#about h1 {
+  margin-bottom: 12px;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.02em;
+}
+
+#about h1 span {
+  color: #c21724;
+}
+
+#about p {
+  font-size: clamp(16px, 2.2vw, 18px);
+  opacity: 0.85;
+  margin-bottom: 24px;
+}
+
+/* Grid Layout */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.about-grid article {
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 20px;
+  background: #fff;
+}
+
+.about-grid h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.about-grid ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+/* Buttons */
+.about-buttons {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.btn.primary {
+  background: #c21724;
+  color: #fff;
+}
+
+.btn.secondary {
+  background: #111;
+  color: #fff;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
